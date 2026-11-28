@@ -1,0 +1,1 @@
+{"description":"Angka Rakyat — a national statistics site for Indonesia, built from BPS data.","name":"angka-rakyat","private":true,"scripts":{"build":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
